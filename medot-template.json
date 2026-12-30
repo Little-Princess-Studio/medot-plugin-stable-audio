@@ -1,0 +1,1 @@
+{"version":1,"pluginId":"generation-stable-audio","templateIds":[],"frontend":"frontend/index.ts","dependencies":["generation-backend"]}

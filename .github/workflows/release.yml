@@ -1,0 +1,16 @@
+name: Release Plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: Little-Princess-Studio/medot-official-plugin-registry/.github/workflows/publish-plugin.yml@main
+    with:
+      plugin_name: 'Stable Audio Open'
+      plugin_description: 'Local ComfyUI Stable Audio Open 1.0 sound effects (SE) & background ambience (BGS) generation.'
+      target: 'any'
+    secrets: inherit
